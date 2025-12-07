@@ -1,38 +1,10 @@
-# AI-Assisted Development Documentation
+# Prompt
+Pasted the entire project Description in a file titled explained.md and made sure to read that to have complete context prior to building anything
 
-This file documents the use of AI tools in the development of the Project Time Tracker CLI.
+"Now that you have the context of the project I am building. I am looking to build a timer that lives inside the terminal that records how long someone has been working on a project for. Please Build the scaffolding of the project for me" 
 
-## AI Tools Used
+"Add features to start a new recording session for a project and another one to stop the current sesssion, I want a feature that shows a log of all past sessions, I also want a report that summarizes the time spent on projects."
 
-*   **Gemini (as CLI agent)**: Used for initial project planning, task breakdown, code generation, and debugging assistance.
+"Run tests to ensure everything looks good withing the assingment" 
 
-## Specific Examples
-
-### Planning
-*   **Prompt**: "read lab explained.md and let me know what you need from me to begin this project"
-*   **Result**: The agent summarized the project requirements and identified key decisions needed (project idea, language).
-*   **Prompt**: "give me a few ideas"
-*   **Result**: The agent provided several project ideas, including the "Project Time Tracker CLI" which was chosen.
-*   **Prompt**: "python"
-*   **Result**: The agent initiated the project setup process for Python.
-
-### Implementation
-*   **Ongoing**: The agent is generating boilerplate code, setting up project structure, and will assist with implementing features, tests, and CI/CD.
-
-### Debugging
-*   **Future Use**: Expected to be used for identifying and resolving code errors.
-
-### Documentation
-*   **Ongoing**: The agent is generating initial `README.md`, `LICENSE`, and `AGENTS.md` content.
-
-## Reflection
-
-### What Worked Well
-*   The AI agent was effective in understanding the project requirements and guiding the initial setup.
-*   It helped in brainstorming project ideas and setting up the basic directory structure and files.
-
-### Challenges
-*   Still in early stages; challenges related to complex code generation or debugging are yet to be encountered.
-
-### Learning Impact
-*   Using AI strategically has streamlined the initial project setup, allowing for a quicker start to development.
+"Help me build a liscense and readme.md"

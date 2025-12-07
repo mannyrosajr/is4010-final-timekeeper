@@ -1,36 +1,80 @@
-# Project Time Tracker CLI
+# Project Time Keeper CLI
 
-A command-line application to help track time spent on various projects or tasks.
+A simple command-line application to track time spent on different projects.
 
 ![Tests](https://github.com/username/repo/actions/workflows/tests.yml/badge.svg)
-![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)
 
 ## Installation
 
-[Step-by-step installation instructions will go here.]
+1.  Clone this repository:
+    ```bash
+    git clone https://github.com/username/repo.git
+    cd repo
+    ```
+2.  Create a virtual environment (recommended):
+    ```bash
+    python -m venv venv
+    source venv/bin/activate  # On Windows: venv\Scripts\activate
+    ```
+3.  Install dependencies:
+    ```bash
+    pip install -r requirements.txt
+    ```
 
 ## Usage
 
-[Examples showing how to use your app will go here.]
+You can run the application using `python -m src.main`.
+
+### Start tracking a new project
+```bash
+python -m src.main start my-awesome-project
+```
+
+### Stop the current session
+```bash
+python -m src.main stop
+```
+
+### Check the status of the current session
+```bash
+python -m src.main status
+```
+
+### View all logged sessions
+```bash
+python -m src.main log
+```
+
+### Generate a report for a project
+```bash
+python -m src.main report my-awesome-project
+```
 
 ## Features
 
-- Track time spent on projects/tasks.
-- View time reports.
-- Data persistence.
+- ✅ Start and stop time tracking for projects.
+- ✅ See the status of the current session.
+- ✅ Log all sessions for all projects.
+- ✅ Generate a summary report for a specific project.
+- ✅ Data is stored in a JSON file in your home directory (`~/.time_tracker/data.json`).
 
 ## Testing
 
 Run the test suite with pytest:
-
 ```bash
-pytest
+python -m pytest
+```
+
+For verbose output:
+```bash
+python -m pytest -v
 ```
 
 ## AI-Assisted Development
 
-This project was developed with assistance from AI tools, including Gemini (as CLI agent). For details, see [AGENTS.md](AGENTS.md).
+This project was developed with assistance from AI tools including Gemini. For details on how AI was used, see [AGENTS.md](AGENTS.md).
 
 ## License
 
